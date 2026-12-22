@@ -8,7 +8,7 @@ from reportlab.platypus import Image as RLImage, PageBreak, Preformatted, Simple
 BASE = Path(r"C:\Users\youssef\Desktop\lab4_discrete")
 SRC_PATH = BASE / "lab4.c"
 IMG_PATH = BASE / "console_output.png"
-PDF_PATH = BASE / "2504455_2504453_ID3_Lab4.pdf"
+PDF_PATH = BASE / "2504455_2504453_2504322_Lab4.pdf"
 
 doc = SimpleDocTemplate(
     str(PDF_PATH),

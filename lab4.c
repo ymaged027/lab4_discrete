@@ -1,7 +1,7 @@
 // discrete structures lab 4
 // youssef maged - 2504455
 // youssef tarek - 2504453
-// omar farghaly - tbd
+// omar farghaly - 2504322
 
 #include <stdio.h>
 
